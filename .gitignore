@@ -1,0 +1,5 @@
+data/output/
+*.Rproj
+.Rhistory
+.RData
+.DS_Store

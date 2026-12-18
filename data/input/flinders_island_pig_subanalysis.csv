@@ -1,0 +1,16 @@
+parameter,low,mode,high,units,source,interpretation
+initial_population,2500,3000,3500,animals,User specification,Current resident Flinders Island population screening range
+strzelecki_population_share,0.30,0.50,0.70,proportion,Flinders Island feral pig management plan,Screening share of the island population in or around Strzelecki National Park
+fire_reduction,0.50,0.70,0.90,proportion,User specification,Reduction in pigs remaining in the final park section after a large fire
+internal_fence_length_per_barrier,15,25,40,km,Screening assumption,New or extended pig-proof fence required for each west-east internal barrier
+fence_capital_cost_per_km,15000,30000,60000,AUD per km,Screening assumption,Capital cost for pig-proof fence construction and extension
+fence_maintenance_years,3,5,8,years,Screening assumption,Maintenance period included in the eradication programme screen
+fence_maintenance_cost_per_km_year,500,1500,3000,AUD per km-year,Screening assumption,Inspection repair and access maintenance
+ki_programme_cost_aud,6000000,7500000,9000000,AUD,Kangaroo Island eradication programme benchmark,Approximate programme cost range anchored to the Kangaroo Island benchmark
+ki_animals_removed,878,878,878,animals,Kangaroo Island eradication programme benchmark,Recorded Kangaroo Island removals used to estimate its operational component
+ki_proof_of_freedom_fraction,0.10,0.20,0.35,proportion,Screening assumption,Share of the Kangaroo Island benchmark retained as proof-of-freedom rather than mobilisation or monitoring
+state_programme_scale,0.80,1.00,1.40,proportion,Screening assumption,Adjustment from the Kangaroo Island local programme allowance to a Tasmanian state-based Flinders programme
+state_mobilisation_share,0.30,0.40,0.50,proportion,Screening assumption,Share of the non-proof-of-freedom local allowance assigned to mobilisation
+northern_section_monitoring_fraction,0.30,0.50,0.75,proportion,Screening assumption,Share of the full local monitoring allowance retained for northern-section monitoring and south-side reinvasion prevention
+park_helicopter_hours_fraction_after_fire,0.40,0.60,0.80,proportion,User specification,Relative helicopter hours per pig in the burned park section due to improved visibility
+target_residual_fraction,0.001,0.001,0.001,proportion,Project convention,Residual population target for eradication screening
