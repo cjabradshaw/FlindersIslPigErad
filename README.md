@@ -106,7 +106,7 @@ active local assumptions in `data/input/flinders_island_pig_subanalysis.csv`
 | `fence_capital_cost_per_km` | 15,000 | 30,000 | 60,000 | A$ km<sup>-1</sup> | fence construction |
 | `fence_maintenance_years` | 3 | 5 | 8 | years | maintenance period |
 | `fence_maintenance_cost_per_km_year` | 500 | 1,500 | 3,000 | A$ km-year<sup>-1</sup> | fence inspection and repair |
-| `ki_programme_cost_aud` | 6.0m | 7.5m | 9.0m | AUD | Kangaroo Island benchmark |
+| `ki_programme_cost_aud` | 7.5m | 7.5m | 7.5m | AUD | fixed Kangaroo Island benchmark; no triangular sampling |
 | `ki_animals_removed` | 878 | 878 | 878 | animals | Kangaroo Island benchmark removals |
 | `ki_proof_of_freedom_fraction` | 0.10 | 0.20 | 0.35 | proportion | excluded proof-of-freedom share |
 | `state_programme_scale` | 0.80 | 1.00 | 1.40 | proportion | state-scale adjustment |

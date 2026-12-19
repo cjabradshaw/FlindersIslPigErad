@@ -6,7 +6,7 @@ internal_fence_length_per_barrier,15,25,40,km,Screening assumption,New or extend
 fence_capital_cost_per_km,15000,30000,60000,AUD per km,Screening assumption,Capital cost for pig-proof fence construction and extension
 fence_maintenance_years,3,5,8,years,Screening assumption,Maintenance period included in the eradication programme screen
 fence_maintenance_cost_per_km_year,500,1500,3000,AUD per km-year,Screening assumption,Inspection repair and access maintenance
-ki_programme_cost_aud,6000000,7500000,9000000,AUD,Kangaroo Island eradication programme benchmark,Approximate programme cost range anchored to the Kangaroo Island benchmark
+ki_programme_cost_aud,7500000,7500000,7500000,AUD,Kangaroo Island eradication programme benchmark,Fixed total programme cost anchored to the Kangaroo Island benchmark; no lower or upper triangular sampling
 ki_animals_removed,878,878,878,animals,Kangaroo Island eradication programme benchmark,Recorded Kangaroo Island removals used to estimate its operational component
 ki_proof_of_freedom_fraction,0.10,0.20,0.35,proportion,Screening assumption,Share of the Kangaroo Island benchmark retained as proof-of-freedom rather than mobilisation or monitoring
 state_programme_scale,0.80,1.00,1.40,proportion,Screening assumption,Adjustment from the Kangaroo Island local programme allowance to a Tasmanian state-based Flinders programme
