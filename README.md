@@ -6,7 +6,7 @@ The repository contains only the local analysis code and its lightweight paramet
 
 Accompanies technical report:
 
-Bradshaw, C.J.A. 2026. <em>Estimating Costs and Assessing Potential Benefits of Eradicating Feral Pigs (Sus scrofa) on Flinders Island, Tasmania</em>. <a href="https://sites.flinders.edu.au/biosecurity-alliance/">Australian Biosecurity Alliance</a>, Flinders University, Adelaide, South Australia. doi:<a href="https://doi.org/10.5281/zenodo.25464801">10.5281/zenodo.25464801</a>
+Bradshaw, C.J.A. 2026. <em>Estimating Costs and Assessing Potential Benefits of Eradicating Feral Pigs (</em>Sus scrofa<em>) on Flinders Island, Tasmania</em>. <a href="https://sites.flinders.edu.au/biosecurity-alliance/">Australian Biosecurity Alliance</a>, Flinders University, Adelaide, South Australia. doi:<a href="https://doi.org/10.5281/zenodo.25464801">10.5281/zenodo.25464801</a>
 
 ## required workflow
 
