@@ -1,4 +1,5 @@
 # Flinders Island pig eradication screening
+<img align="right" src="www/pig.svg" alt="pig icon" width="230" style="margin-top: 20px">
 
 This is a screening analysis for feral-pig eradication on Flinders Island, Bass Strait, Tasmania.
 
@@ -143,3 +144,6 @@ outputs written to `data/output/flinders_island_pig_subanalysis/`:
 - The Kangaroo Island programme cost is aggregate; the proof-of-freedom share is assumed because a public component breakdown is unavailable.
 - The northern-section scenario does not demonstrate island-wide eradication and does not include proof-of-freedom costs.
 - Reinvasion through gaps, animal movement around barriers, shipping or boating introductions, and long-term island biosecurity require separate assessment.
+<br>
+<br>
+<p><a href="https://www.flinders.edu.au"><img align="bottom-left" src="www/Flinders_University_Logo_Stacked_RGB_Master.png" alt="Flinders University" height="80" style="margin-top: 20px"></a> &nbsp; &nbsp; <a href="https://globalecologyflinders.com"><img align="bottom-left" src="www/GEL Logo Kaurna New Transp.png" alt="GEL logo" height="100" style="margin-top: 20px"></a></p>
